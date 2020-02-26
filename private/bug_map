@@ -12,7 +12,6 @@ shell perfetto_traces_data_file file b/530215159
 shell sysfs_net file b/524724622
 shell system_dlkm_file dir b/524724622
 shell vm_data_file dir b/524724622
-system_server_startup zygote fd b/524739284
 traced_perf app_data_file dir b/524740628
 untrusted_app block_device dir b/535461058
 untrusted_app proc_diskstats file b/535461058
