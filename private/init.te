@@ -60,6 +60,9 @@ set_prop(init, powerctl_prop)
 
 set_prop(init, userspace_reboot_exported_prop)
 
+# CLOCK_BOOTTIME_ALARM is used by the auto-reboot feature
+allow init self:global_capability2_class_set wake_alarm;
+
 # Allow the media variant properties to be set in init.
 set_prop(init, media_variant_prop)
 
