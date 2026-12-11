@@ -6,6 +6,7 @@
 (typeattributeset new_objects
   ( new_objects
     erase_secure_element_prop
+    gnss_iono_proxy_prop
     port_security_mode_prop
     aisealhostservice
     aiseal_data_file
