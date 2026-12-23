@@ -10,6 +10,8 @@ allow platform_app_all icon_file:file { open getattr read };
 # created by system server.
 allow platform_app_all { apk_tmp_file apk_private_tmp_file }:dir rw_dir_perms;
 allow platform_app_all { apk_tmp_file apk_private_tmp_file }:file rw_file_perms;
+# Verify v4 signatures of staged and installed APKs (PackageInstaller).
+allowxperm platform_app_all { apk_data_file apk_tmp_file apk_private_tmp_file }:file ioctl FS_IOC_MEASURE_VERITY;
 allow platform_app_all apk_private_data_file:dir search;
 # ASEC
 allow platform_app_all asec_apk_file:dir create_dir_perms;
